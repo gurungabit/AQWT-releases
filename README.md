@@ -1,2 +1,29 @@
-# AQWT-releases
-Official release binaries for AQWT (macOS, Windows, Linux)
+# AQWT Releases
+
+Prebuilt desktop binaries for **AQWT** (macOS, Windows, and Linux).
+
+Download the latest build from the [**Releases**](https://github.com/gurungabit/AQWT-releases/releases) page.
+
+## Downloads
+
+| Platform | Architecture | Package |
+| --- | --- | --- |
+| macOS 11+ | Apple Silicon (`arm64`) | `AQWT-macos-arm64.zip` |
+| Windows 10/11 | x64 (`x86_64`) | `AQWT-windows-x64.zip` |
+| Linux | x64 (`x86_64`) | `AQWT-linux-x64.tar.gz` |
+
+## Quick Start
+
+- **macOS**: Unzip `AQWT-macos-arm64.zip` and move `AQWT.app` to `/Applications`. If Gatekeeper blocks the unsigned app, run `xattr -dr com.apple.quarantine /Applications/AQWT.app`.
+- **Windows**: Extract `AQWT-windows-x64.zip` and run `aqwt.exe` (keep `aqwt-game.exe` in the same folder).
+- **Linux**: Extract `tar -xzf AQWT-linux-x64.tar.gz` and run `./AQWT-linux-x64/aqwt` (keep `aqwt-game` in the same folder). Requires Vulkan/OpenGL graphics drivers and ALSA/PulseAudio/PipeWire audio.
+
+## Verify Checksums
+
+Each release includes a `SHA256SUMS.txt` file:
+
+```bash
+# macOS / Linux
+shasum -a 256 -c SHA256SUMS.txt
+# or: sha256sum -c SHA256SUMS.txt
+```
