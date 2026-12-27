@@ -2,7 +2,7 @@
 
 Prebuilt desktop binaries for **AQWT** (macOS, Windows, and Linux).
 
-Download the latest build from the [**Releases**](https://github.com/gurungabit/AQWT-releases/releases) page.
+Download the latest build from the [**Releases**](https://github.com/gurungabit/AQWT-releases/releases) page. Starting with **v0.2.0**, AQWT checks for updates automatically and notifies you inside the launcher when a new version is available.
 
 ## Downloads
 
@@ -15,8 +15,8 @@ Download the latest build from the [**Releases**](https://github.com/gurungabit/
 ## Quick Start
 
 - **macOS**: Unzip `AQWT-macos-arm64.zip` and move `AQWT.app` to `/Applications`. If Gatekeeper blocks the unsigned app, run `xattr -dr com.apple.quarantine /Applications/AQWT.app`.
-- **Windows**: Extract `AQWT-windows-x64.zip` and run `aqwt.exe` (keep `aqwt-game.exe` in the same folder).
-- **Linux**: Extract `tar -xzf AQWT-linux-x64.tar.gz` and run `./AQWT-linux-x64/aqwt` (keep `aqwt-game` in the same folder). Requires Vulkan/OpenGL graphics drivers and ALSA/PulseAudio/PipeWire audio.
+- **Windows**: Extract `AQWT-windows-x64.zip` and run `aqwt.exe` (single executable).
+- **Linux**: Extract `tar -xzf AQWT-linux-x64.tar.gz` and run `./AQWT-linux-x64/aqwt`. Requires Vulkan/OpenGL graphics drivers and ALSA/PulseAudio/PipeWire audio.
 
 ## Verify Checksums
 
