@@ -27,3 +27,9 @@ Each release includes a `SHA256SUMS.txt` file:
 shasum -a 256 -c SHA256SUMS.txt
 # or: sha256sum -c SHA256SUMS.txt
 ```
+
+## Credits
+
+- **[Skua](https://github.com/auqw/Skua) and [auqw/Scripts](https://github.com/auqw/Scripts)**: quest steps in nine built-in story scripts (Brightoak, Fourth Dimensional Pyramid, Glacera, Kimberly, Lionfang, Poison Forest, Pyrewatch, Ravenloss, Temple of Doom) are adapted from `auqw/Scripts`, as are some map item IDs in the Brethwren reputation script.
+
+Thanks to their authors and contributors. AQWT is not affiliated with or endorsed by these projects.
